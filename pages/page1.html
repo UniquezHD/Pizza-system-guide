@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/page1.css">
+    <script src="../js/js.js"></script>
+    <title>Selvbetjening</title>
+</head>
+<body>
+    <div class="grid-container">
+
+        <div class="sidebar" style="grid-area: sidebar;">
+            <ul class="sidebar-items">
+
+                <li class="sidebar-item"><span><a class="link" href="../index.html">Intro</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page1.html">Setup projected</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page2.html">Pizza selection & kurv</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page3.html">Placer ordre & recipe</a></span></li>
+
+            </ul>
+        </div>
+
+        <div class="content-box" style="grid-area: sub-title; text-align: center;">
+            <h2 class="content-title">Setup projected</h2>
+            
+            <!-- <img class="toggle-nightmode" onclick='Toggle();' id="toggle" src="src/res/sun.png" alt=""> -->
+            
+            <img class="toggle-nightmode" onclick='Toggle();' id="toggle" src="../res/sun.png" alt="">
+        </div>
+        <div class="content-box" style="grid-area: box-2;">
+            <p>Hvis du ikke har visual studio installeret kan du downloade det <a target="_blank" href="https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false">Her,</a> du vil muligvis skulle bruge hjælp til et administrator login for at installere det.</p>
+            <br>
+            <p>Når det er installeret åben det og klik på Create a new project derefter søg på windows forms app (.NET Framework) og vælg den. Giv Projected et navn og klik create. Rename din Form1.cs til Main.cs</p>
+        </div>
+        <div class="content-box" style="grid-area: box-1;">
+            <img src="../res/program.png" class="program-img" alt="">
+        </div>
+        <div class="content-box" style="grid-area: box-3;">
+            <p>Lav folder strukturen som vist til højre derefter giv din pizza class 4 private variables. <span class="bold">string name</span>, <span class="bold">double price</span>, <span class="bold">List&lt;string&gt; toppings</span>, <span class="bold">int amount</span>; og de tilhørende get functions og en constructer til at sætte de initialized values. Åben pizzas.json og lav en data skabelon du kan se syntax <a target="_blank" href="https://www.w3schools.com/js/js_json.asp">Her.</a> Du skal have en root value der holder alle pizzaerne som fx pizzas også have et <span class="bold">array</span> med pizzaer i hvilket har en <span class="bold">string name</span> value, <span class="bold">double price</span> value og <span class="bold">array toppings</span> value hvilket gør det nemt senere at loop igennem</p>
+        </div>
+
+        <div class="content-box" style="grid-area: box-4;">
+            <p class="filetree">src</p>
+            <p class="filetree">&nbsp;⤷ class</p>
+            <p class="filetree">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⤷ Pizza.cs</p>
+            <p class="filetree">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ordre.cs</p>
+            <p class="filetree">src</p>
+            <p class="filetree">&nbsp;⤷ frm</p>
+            <p class="filetree">src</p>
+            <p class="filetree">&nbsp;⤷ json</p>
+            <p class="filetree">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⤷ Pizza.json</p>
+            <p class="filetree">src</p>
+            <p class="filetree">&nbsp;⤷ res</p>
+        </div>
+
+        <div class="content-box" style="grid-area: box-5;">
+            <p>Her er et eksempel på hvordan json filen kunne se ud.</p>
+            <p>Tilføj en ComboBox, For at du kan arbejde med json i c# skal vi include System.Text.Json Doc <a target="_blank" href="https://learn.microsoft.com/en-us/dotnet/api/system.text.json?view=net-10.0">Her.</a> Over vores Main() function skal du lave en variable af type <span class="bold">JsonElement</span> som indeholder dit root pizzas element fra json filen, som indeholder alle pizzaerne. Du skal nu adde pizzaerne til ComboBoxen hvilket kan gøres nemt med et ”for loop” fordi du har adgang til længden af dit JsonElement ved hjælp af <span class="underline">.GetArrayLength()</span> functionen, så du kan loop igennem index’erne og adde dem til ComboBoxen.</p>
+        </div>
+        <div class="content-box" style="grid-area: box-6;">
+            <img src="../res/json.png" class="program-img" alt="">
+        </div>
+        <div class="footer" style="grid-area: footer;">
+            <ul>
+                <li>https://visualstudio.microsoft.com/downloads/</li>
+                <li>https://www.w3schools.com/js/js_json.asp</li>
+                <li>https://learn.microsoft.com/en-us/dotnet/api/system.text.json.jsonelement?view=net-10.0</li>
+                <li>Forfatter: Yannick Larsen</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

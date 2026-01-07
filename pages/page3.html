@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/page3.css">
+     <script src="../js/js.js"></script>
+    <title>Selvbetjeningssystem</title>
+</head>
+<body>
+    <div class="grid-container">
+
+        <div class="sidebar" style="grid-area: sidebar;">
+            <ul class="sidebar-items">
+
+          <!--       <li class="sidebar-item"><span><a class="link" href="../../index.html">Setup projected</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page2.html">Pizza selection & kurv</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page3.html">Placer ordre & recipe</a></span></li> -->
+
+                <li class="sidebar-item"><span><a class="link" href="../index.html">Intro</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page1.html">Setup projected</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page2.html">Pizza selection & kurv</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page3.html">Placer ordre & recipe</a></span></li>
+            </ul>
+        </div>
+
+        <div class="content-box" style="grid-area: sub-title; text-align: center;">
+            <h2 class="content-title">Placer ordre & recipe</h2>
+
+            <!-- <img class="toggle-nightmode" onclick='Toggle();' id="toggle" src="src/res/sun.png" alt=""> -->
+            
+            <img class="toggle-nightmode" onclick='Toggle();' id="toggle" src="../res/sun.png" alt="">
+
+        </div>
+        <div class="content-box" style="grid-area: box-2;">
+            <p>Du skal nu sikre dig i Click eventet:</p>
+            <ul>
+                &nbsp;&nbsp;&nbsp;•	at der er valgt en item i ComboBoxen
+                <br>
+                &nbsp;&nbsp;&nbsp;•	om delivery er checked, hvis den er skal du have et if &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;statement, så de ikke behøver at udfylde adresse &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;men kun navn
+                <br>
+                &nbsp;&nbsp;&nbsp;•	at zipcode textboxen er tal
+                <br>
+                &nbsp;&nbsp;&nbsp;•	at ingen af dem er tomme hvis delivery er &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;checked
+           </ul>
+        </div>
+        <div class="content-box" style="grid-area: box-1;">
+            <p>Tilføj 3 TextBox for navn og adresse information, en Checkbox for delivery og en Button som place ordre. I knappens Click event initializer du din ordre Class med alle vores variables fra interfacet.</p>
+            <p>Tilføj et nyt form og put den i din <span class="bold">frm</span> folder og kald den Recipe, som så tager din ordre Class som argument.</p>
+        </div>
+        
+        <div class="content-box" style="grid-area: box-3;">
+            <p>I dit Click event kan du nu åbne Recipe.cs(win form) med ordre class objectet med ShowDialog. Læs mere om win forms <a target="_blank" href="https://learn.microsoft.com/en-us/dotnet/desktop/winforms/">Her.</a></p>
+            <br>
+            <p>Tilføj en TextBox som er Multiline og ReadOnly og en Button med et Click event. Læs mere om TextBox <a target="_blank" href="https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.textbox?view=windowsdesktop-10.0">Her.</a></p>
+            <br>
+            <p>I Recipe.cs initializer du variables med de argumenter du gav Recipe.cs fra det andet form, og laver en function som InitTextBox() som tager alt information og formatere det til interfacet.</p>
+            <br>
+            <p>Format: </p>
+            <ul>
+                &nbsp;&nbsp;&nbsp;• Navn, adresse, tlf-nummer<br>
+                &nbsp;&nbsp;&nbsp;• Levering status ja eller nej<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Pizzaer(for loop): <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Pizza antal<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Pizza navn<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Pizza pris<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Pizza ingredienser(for loop)<br>
+                &nbsp;&nbsp;&nbsp;• Total pris med rabat =< 200kr
+                &nbsp;&nbsp;&nbsp;• Total rabat =< 200kr
+            </ul>
+        </div>
+
+        <div class="content-box" style="grid-area: box-4;">
+            <img src="../res/recipe.png" class="2dimloop-img" alt="">
+        </div>
+
+        <div class="content-box" style="grid-area: box-5;">
+           <p>I Click eventet laver du et timestamp og åbner en FolderBrowserDialog, hvis brugeren vælger en folder, gemmer du filen der, med navnet recipe-{timeStamp}.txt også putter alt fra TextBoxen ind i filen også lukker Recipe.cs Formet.</p>
+        </div>
+        <div class="content-box" style="grid-area: box-6;">
+
+        </div>
+        <div class="footer" style="grid-area: footer;">
+            <ul>
+                <li>https://learn.microsoft.com/en-us/dotnet/desktop/winforms/</li>
+                <li>https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.textbox?view=windowsdesktop-10.0</li>
+                <li>Forfatter: Yannick Larsen</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

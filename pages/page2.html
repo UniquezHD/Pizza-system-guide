@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/page2.css">
+     <script src="../js/js.js"></script>
+    <title>Selvbetjeningssystem</title>
+</head>
+<body>
+    <div class="grid-container">
+
+        <div class="sidebar" style="grid-area: sidebar;">
+            <ul class="sidebar-items">
+
+                <!-- <li class="sidebar-item"><span><a class="link" href="../../index.html">Setup projected</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page2.html">Pizza selection & kurv</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page3.html">Placer ordre & recipe</a></span></li> -->
+
+                <li class="sidebar-item"><span><a class="link" href="../index.html">Intro</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page1.html">Setup projected</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page2.html">Pizza selection & kurv</a></span></li>
+                <li class="sidebar-item"><span><a class="link" href="page3.html">Placer ordre & recipe</a></span></li>
+            </ul>
+        </div>
+
+        <div class="content-box" style="grid-area: sub-title; text-align: center;">
+            <h2 class="content-title">Pizza selection & kurv</h2>
+            
+            <!-- <img class="toggle-nightmode" onclick='Toggle();' id="toggle" src="src/res/sun.png" alt=""> -->
+
+            <img class="toggle-nightmode" onclick='Toggle();' id="toggle" src="../res/sun.png" alt="">
+        </div>
+        <div class="content-box" style="grid-area: box-2;">
+            <p>Du kan initialize dit JsonElement under InitializeComponent() i din main function. Derefter tilføj et SelectedIndexChanged event til ComboBoxen og tilføj en CheckBox for hver ingrediens som på billedet i <a href="../../index.html">Setup projected.</a> I SelectedIndexChanged functionen skal du checke om den selected index ikke er <span class="bold">== -1</span> og et foreach loop til at sætte alle checkboxes til false. Lav en variable der hedder ingredienser som bruger dit JsonElement med dit selected index fra ComboBoxen som dit index pointer, så du kan få fat i den valgte pizzas ingredienser.</p>
+        </div>
+        <div class="content-box" style="grid-area: box-1;">
+            <p>Dit flag er en enum kaldt <span class="bold">FLAG</span> som har en <span class="bold">ADD</span> og en <span class="bold">SUBTRACT</span> til at fortælle din CalcTotalPrice() function om du vil add eller subtract price value der er givet</p>
+            <br>
+            <img style="width: 340px; height: 30px;" src="../res/flag.png" class="2dimloop-img" alt="">
+            <p>Du kan læse mere om Enum <a target="_blank" href="https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum">Her.</a></p>
+            <p>Så mangler du bare et label som CalcTotalPrice() kan sætte sin value til og en delete Button med et Click event som først trækker de valgte pizzaer af med <span class="bold">subtract</span> flaget så deres korrekte pris og så fjerner dem fra CheckedListBox</p>
+        </div>
+        <div class="content-box" style="grid-area: box-3;">
+            <p>For at kunne checke de forskellige Checkboxes ud, fra den valgte pizza kan du lave et 2 dimensionalt for loop med et switch statement indeni, så du kan sætte de forskellige CheckBoxe til true, hvis pizzaen indeholder ingrediensen</p>
+        </div>
+        <div class="content-box" style="grid-area: box-4;">
+            <img src="../res/2dimloop.png" class="2dimloop-img" alt="">
+        </div>
+
+        <div class="content-box" style="grid-area: box-5;">
+           <p>Tilføj en CheckedListBox, TextBox og en Button, som har et Click event. Lav en global <span class="bold">List&lt;Pizza&gt;</span> variable og derefter lav en ny instance af din Pizza class med alle pizza informationerne og add den til din CheckedListBox og til din <span class="bold">List&lt;Pizza&gt;</span> og til sidste mangler du at bruge en CalcTotalPrice(), function som du ikke har lavet endnu, som tager pizzaernes <span class="bold">price * amount</span> fra TextBoxen og et <span class="bold">ADD</span> flag.  Du kan læse mere om List&lt;T&gt; <a target="_blank" href="https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-10.0">Her.</a></p>
+        </div>
+        <div class="content-box" style="grid-area: box-6;">
+           <p>Du skal nu sikre dig i Click eventet:</p>
+           <ul>
+                &nbsp;&nbsp;&nbsp;•	at det er et <span class="bold">Tal</span> som er indtastet i TextBoxen <br>
+                &nbsp;&nbsp;&nbsp;•	at TextBoxen ikke er tom <br>
+                &nbsp;&nbsp;&nbsp;•	at tallet ikke er 0 i TextBoxen <br>
+                &nbsp;&nbsp;&nbsp;•	at der er valgt en item i ComboBoxen
+           </ul>
+        </div>
+        <div class="footer" style="grid-area: footer;">
+            <ul>
+                <li>https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-10.0</li>
+                <li>https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum</li>
+                <li>Forfatter: Yannick Larsen</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+.grid-container{
+    margin-left: 20%;
+    margin-right: 20%;
+    height: 100%;
+    display: grid;
+    min-width: 700px;
+    max-width: 800px;
+    grid-template-columns: 100px 1fr 1fr;
+    grid-template-rows: 70px 1fr 1fr auto;
+    gap: 1rem;
+    grid-template-areas: 
+    "sub-title sub-title sub-title"
+    "sidebar box-2 box-2"
+    "sidebar box-3 box-4"
+    "sidebar box-5 box-6"
+    "sidebar box-5 box-1"
+    "footer footer footer";
+}
